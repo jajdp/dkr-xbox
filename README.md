@@ -1,7 +1,7 @@
 # Diddy Kong Racing on Xbox — the UWP port
 
 How to take [Golden Balloon](https://github.com/akratch/goldenballoon), the native source port of
-*Diddy Kong Racing* (N64, 1997), and run it **on an Xbox Series X in Developer Mode**, as a UWP
+*Diddy Kong Racing* (N64, 1997), and run it **on an Xbox Series X or Series S in Developer Mode**, as a UWP
 package you build and sign yourself.
 
 *(Español: [README.es.md](README.es.md))*
@@ -15,13 +15,37 @@ of it played to the end with a controller, so it is playable from start to finis
 
 ## Which console this was tested on
 
-**An Xbox Series X**, in Developer Mode. Both of the consoles this was built and tested on are Series X,
-so that is the only hardware anything claimed here covers.
+**An Xbox Series X and an Xbox Series S**, both in Developer Mode.
 
-**A Series S has never been tried — not once.** It is a different machine: less memory available to a
-game and a weaker GPU. This may work on one, it may run slower, or it may not start at all; nothing here
-has been measured on it. If you run it on a Series S, what you get is not what this README reports, and
-none of the numbers here are a promise about that console.
+- **Series X** — where it was built, measured and played to the end. Any figure here that does not name
+  a console comes from this one.
+- **Series S** — played with a controller in December 2026, and **it runs well**: the same package, with
+  nothing changed for this console. The FPS counter reads **60** on it too, once the two lines of the
+  next section are in place.
+
+## 60 FPS: two lines in a text file
+
+**As installed, the game shows 30 frames per second. It can show 60.** Thirty is the N64 game's own
+cadence, and the physics and the race clock depend on it, so that is left alone. What goes up is how
+many frames are *presented*: Golden Balloon, the project this port is built on, reconstructs the ones in
+between. It moves like 60 and plays exactly the same.
+
+Open the game once and close it. Then, through the console's Device Portal, put a file called
+`diagnostico.txt` in the game's `LocalState\mdkr64\mdkr64\` folder, with these two lines:
+
+```text
+MDKR_PRESENT_RATE=60
+MDKR_PRESENT_SMOOTHING=interpolate
+```
+
+Open the game again and the FPS counter reads 60 (**R3** shows and hides it). It does on the Series X
+and on the Series S.
+
+⚠ **The file belongs to the console, not to the package.** On a second Xbox the game is back at 30 until
+you put the file there too. Updating the game keeps the file; uninstalling it deletes it.
+
+Step by step, and why it has to be the number and not the word `display`:
+[`docs/INSTALL.md`](docs/INSTALL.md) §8.
 
 ## What this repository is
 

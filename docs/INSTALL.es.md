@@ -3,7 +3,7 @@
 *(English: [INSTALL.md](INSTALL.md))*
 
 De principio a fin: de una copia limpia de Golden Balloon al juego corriendo en una Xbox Series X
-en modo desarrollador.
+o Series S en modo desarrollador.
 
 **Lo que tarda cada paso**, medido en la máquina donde se probó (un sobremesa reciente; en la tuya
 será otra cosa, y los tres primeros son preparación de una sola vez):
@@ -528,7 +528,12 @@ MDKR_PRESENT_SMOOTHING=interpolate
 
 3. Cierra el juego del todo y vuelve a abrirlo.
 
-Pulsa **R3** y el contador debería marcar 60.
+El contador de FPS debería marcar 60 (**R3** lo muestra y lo oculta). Comprobado en una Series X y en
+una Series S.
+
+⚠ **El archivo es de la consola, no del paquete.** Hazlo en cada Xbox donde instales el juego: sin el
+archivo allí va a 30, y nada en pantalla te dice por qué. Actualizar el juego conserva el archivo;
+desinstalarlo lo borra.
 
 ⚠ **Pon el número, no la palabra `display`.** La consola no informa del refresco de la tele, así
 que con `display` la política se queda sin límite y presenta tan rápido como puede: en las pruebas

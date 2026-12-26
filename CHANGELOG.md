@@ -6,6 +6,20 @@ The versions here are **the repository's**, not the package's. The package versi
 pass to `package_uwp.py --version`, and it has to go up on every package you install, because the
 console will not replace a package with one of the same version.
 
+## [1.1.2] — 2026-12-26
+
+### Changed
+
+- **How to get 60 FPS is on the front page now.** The steps were already in `docs/INSTALL.md` §8, but the
+  README never mentioned them, so whoever stopped there took the 30 of the N64 game for the limit of the
+  port. It is two lines in a text file.
+- **And what was missing from those steps: the file belongs to the console, not to the package.** On a
+  second Xbox the game was back at 30, because the file had stayed on the first one. Both documents say it
+  now, and that updating the game keeps the file while uninstalling it deletes it.
+- **It has now been played on an Xbox Series S, and it runs well.** The README used to say that console
+  had never been tried, because it had not. It is the same package as on the Series X, with nothing
+  changed for it. The FPS counter reads 60 on it too. The recipe and the tools are the same as in 1.1.1.
+
 ## [1.1.1] — 2026-11-03
 
 ### Changed

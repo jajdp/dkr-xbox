@@ -2,8 +2,8 @@
 
 *(Español: [INSTALL.es.md](INSTALL.es.md))*
 
-Start to finish: from a clean checkout of Golden Balloon to the game running on an Xbox Series X in
-Developer Mode.
+Start to finish: from a clean checkout of Golden Balloon to the game running on an Xbox Series X or
+Series S in Developer Mode.
 
 **How long each step takes**, measured on the machine this was tested on (a recent desktop; your
 mileage will differ, and the first three are one-time setup):
@@ -516,7 +516,11 @@ MDKR_PRESENT_SMOOTHING=interpolate
 
 3. Close the game completely and open it again.
 
-Press **R3** and the counter should read 60.
+The FPS counter should read 60 (**R3** shows and hides it). Checked on a Series X and on a Series S.
+
+⚠ **The file belongs to the console, not to the package.** Do this on every Xbox you install the game
+on: without the file it runs at 30 there, and nothing on screen tells you why. Updating the game keeps
+the file; uninstalling it deletes it.
 
 ⚠ **Give it the number, not the word `display`.** The console does not report the TV's refresh
 rate, so with `display` the policy ends up with no deadline and presents as fast as it can — in
