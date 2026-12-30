@@ -1,0 +1,50 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Diddy Kong Racing",
+  "wikidata": "Q545072",
+  "system": "N64",
+  "type": "port",
+  "original": {
+    "region": "USA",
+    "revision": "1.1 (Rev 1)",
+    "serial": "NUS-NDYE-USA",
+    "sha1": "6d96743d46f8c0cd0edb0ec5600b003c89b93755",
+    "crc32": "5acca298",
+    "size": 12582912
+  },
+  "project": "Golden Balloon for Xbox (UWP port)",
+  "status": "playable",
+  "targets": [
+    "Xbox Series"
+  ],
+  "toolchain": [
+    "Dawn",
+    "Sdl2"
+  ],
+  "approach": "UWP port of Golden Balloon, the native port made from the decompilation; it draws with Dawn (WebGPU) on Direct3D 12.",
+  "started": "2026-09-14",
+  "maintainers": [
+    {
+      "name": "jajdp",
+      "link": "https://github.com/jajdp"
+    }
+  ],
+  "links": [
+    {
+      "label": "Original project",
+      "url": "https://github.com/akratch/goldenballoon"
+    },
+    {
+      "label": "Decompilation it builds on",
+      "url": "https://github.com/DavidSM64/Diddy-Kong-Racing"
+    }
+  ],
+  "tags": [
+    "xbox",
+    "uwp",
+    "dev-mode",
+    "racing",
+    "60fps"
+  ],
+  "notes": "This is a port: the PC game is Golden Balloon, by akratch, made on DavidSM64's decompilation. This repository has what the Xbox needs, as a recipe to build it, with no executables. On a Series X it was finished with a controller in all its modes: the adventure, the mirrored second run through it and the tracks. On a Series S it also plays well. It runs at 60 FPS on both, with two lines of configuration that the guide gives."
+}
