@@ -503,7 +503,8 @@ physics, input or timers.
 > design note is titled *"Original gameplay with modern presentation"*. What this port adds is a
 > way to switch it on **on a console**, where the game's settings file is not read.
 
-It is done with a text file. With the game installed and run at least once:
+It is done with a text file. With the game installed, and opened at least once, which is when it makes its
+folder:
 
 1. Open the console's Device Portal in a browser and go to the app's **File explorer**, inside
    `LocalState\mdkr64\mdkr64\`.

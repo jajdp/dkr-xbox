@@ -515,7 +515,8 @@ adelantar físicas, entrada ni temporizadores.
 > se titula *«Original gameplay with modern presentation»*. Lo que aporta este port es la forma de
 > activarla **en una consola**, porque allí el archivo de ajustes del juego no se lee.
 
-Se hace con un archivo de texto. Con el juego ya instalado al menos una vez:
+Se hace con un archivo de texto. Con el juego instalado, y abierto al menos una vez, que es cuando crea su
+carpeta:
 
 1. Abre el Device Portal de la consola en el navegador y ve al explorador de archivos de la
    aplicación (**File explorer**), dentro de `LocalState\mdkr64\mdkr64\`.

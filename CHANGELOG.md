@@ -6,6 +6,15 @@ The versions here are **the repository's**, not the package's. The package versi
 pass to `package_uwp.py --version`, and it has to go up on every package you install, because the
 console will not replace a package with one of the same version.
 
+## [1.1.3] — 2026-12-30
+
+### Fixed
+
+- **The Spanish guide left out a step on the way to 60 FPS.** Before putting `diagnostico.txt` on the console, the
+  game has to have been opened once: that is when it makes the folder the file goes in, and until then the portal
+  does not show it. English said so, and Spanish only asked for the game to be installed (`docs/INSTALL.es.md`, §8).
+  Now both say it, and why. The recipe and the tools are the same as in 1.1.2.
+
 ## [1.1.2] — 2026-12-26
 
 ### Changed
