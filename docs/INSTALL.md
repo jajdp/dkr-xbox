@@ -549,3 +549,5 @@ thing on the console: the WebGPU adapter it picked, the ROM validation, and Dawn
 | It launches and dies instantly, nothing on screen | Enable crash dumps in the Device Portal, launch, pull the `.dmp`. That is how §3.4 was found |
 | The console shows the old version | The version did not go up, or the manifest template's `Version=` was edited (§3) |
 | Models are invisible but text draws | `patch_attributes.py` did not apply. [`HOW-IT-WORKS.md`](HOW-IT-WORKS.md) §3.1 |
+
+If what happens to you is not in the table, [tell us](../README.md#something-fails).

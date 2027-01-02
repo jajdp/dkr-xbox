@@ -4,7 +4,7 @@ Cómo coger [Golden Balloon](https://github.com/akratch/goldenballoon), el port 
 *Diddy Kong Racing* (N64, 1997), y hacerlo correr **en una Xbox Series X o Series S en modo desarrollador**,
 como un paquete UWP que construyes y firmas tú.
 
-*(English: [README.md](README.md))*
+*(English: [README.md](README.md))* · **[¿Algo falla?](#algo-falla)**
 
 No existía ningún port UWP de este juego, así que se escribió desde cero: no hay un segundo
 proyecto de CMake ni un árbol duplicado.
@@ -142,6 +142,19 @@ dieciséis archivos que el port toca, y al compilarla da **256 de 256 objetos co
 `.text` idéntica** frente al árbol que corre en la consola. Los ejecutables difieren en 13 bytes
 de 5.829.120 — la marca de tiempo del enlace y el GUID de depuración. Ver
 [`CHANGELOG.md`](CHANGELOG.md).
+
+## ¿Algo falla?
+
+**[Avísanos aquí](https://github.com/jajdp/dkr-xbox/issues/new/choose)**, tanto si es el juego como si es un paso de la guía. El formulario
+pide tu versión, dónde juegas, cómo se repite y **una prueba: el registro, una foto o un vídeo**. Sin ella solo podemos adivinar.
+
+- **El registro**: `registro.txt`. Bájalo **antes de volver a abrir el juego**, porque empieza de nuevo. En el portal de la consola, con el
+  juego cerrado, está en **File explorer** → **LocalAppData** → la carpeta que empieza por el `Name` que le pusiste a tu paquete →
+  `LocalState` → `mdkr64` → `mdkr64`, y se baja con el icono de la columna **Save**.
+- **Una foto o un vídeo**: con el móvil vale. El portal también hace fotos, en **Media capture** → **Capture Screenshot**.
+- **Tu partida**, si puedes, dentro de un `.zip`: los archivos de `LocalState\mdkr64\mdkr64\save`. Nos ahorra jugar hasta ahí.
+
+Si te va bien, también hay un formulario para decirlo: es lo que menos sabemos.
 
 ## Créditos y licencia
 

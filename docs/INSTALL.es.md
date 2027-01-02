@@ -562,3 +562,5 @@ la validación de la ROM y el callback `[webgpu] device error` de Dawn.
 | Arranca y muere al instante, sin nada en pantalla | Activa los volcados de fallo en el Device Portal, lanza y baja el `.dmp`. Así se encontró el §3.4 |
 | La consola sigue mostrando la versión vieja | La versión no subió, o se editó el `Version=` de la plantilla del manifiesto (§3) |
 | Los modelos no se ven pero el texto sí | `patch_attributes.py` no se aplicó. [`HOW-IT-WORKS.es.md`](HOW-IT-WORKS.es.md) §3.1 |
+
+Si lo que te pasa no está en la tabla, [avísanos](../README.es.md#algo-falla).

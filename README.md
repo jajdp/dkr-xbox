@@ -4,7 +4,7 @@ How to take [Golden Balloon](https://github.com/akratch/goldenballoon), the nati
 *Diddy Kong Racing* (N64, 1997), and run it **on an Xbox Series X or Series S in Developer Mode**, as a UWP
 package you build and sign yourself.
 
-*(Español: [README.es.md](README.es.md))*
+*(Español: [README.es.md](README.es.md))* · **[Something fails?](#something-fails)**
 
 No UWP build of this game existed, so the port was written from scratch: there is no second CMake
 project and no duplicated tree.
@@ -141,6 +141,19 @@ And the recipe is judged separately from the port: applied to a clean `v1.7.0` c
 reproduces all sixteen files the port touches, and building it gives **256 of 256 objects with an
 identical `.text` section** against the tree that runs on the console. The executables differ by 13
 bytes out of 5,829,120 — the link timestamp and the debug GUID. See [`CHANGELOG.md`](CHANGELOG.md).
+
+## Something fails?
+
+**[Tell us here](https://github.com/jajdp/dkr-xbox/issues/new/choose)**, whether it is the game or a step of the guide. The form asks for
+your version, where you play, how to repeat it and **one proof: the log, a picture or a video**. Without it we can only guess.
+
+- **The log**: `registro.txt`. Get it **before opening the game again**, because it starts over. In the console's portal, with the game
+  closed, it is in **File explorer** → **LocalAppData** → the folder that starts with the `Name` you gave your package → `LocalState` →
+  `mdkr64` → `mdkr64`, and the icon under **Save** downloads it.
+- **A picture or a video**: one from your phone is fine. The portal takes pictures too, in **Media capture** → **Capture Screenshot**.
+- **Your save**, if you can, inside a `.zip`: the files in `LocalState\mdkr64\mdkr64\save`. It spares us playing up to that point.
+
+If it works well for you, there is a form to say so too: it is what we know least about.
 
 ## Credits and license
 
